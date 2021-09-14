@@ -94,7 +94,7 @@ scm_version()
 			if atag="$(git describe --abbrev=12 2>/dev/null)"; then
 				echo "$atag" | awk -F- '{printf("/%s", substr($(NF),2,12))}'
 			else
-				head="$(echo $head | cut -c1-12)"
+				head="$(echo $head | cut -c1-8)"
 				printf '%s%s' / $head
 			fi
 		fi
